@@ -1,0 +1,1 @@
+![MetricbeatExample](https://github.com/SushmaaL/ELK-Stack-Project/blob/main/Images/MetricbeatExample.png)
