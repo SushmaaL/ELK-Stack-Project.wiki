@@ -1,0 +1,1 @@
+[Filebeat Example](https://github.com/SushmaaL/ELK-Stack-Project/blob/main/Images/Filebeat.png)
